@@ -1,0 +1,37 @@
+{
+  "name": "@ldesign/app-react",
+  "version": "0.1.0",
+  "private": true,
+  "description": "React application powered by LDesign engine and tools",
+  "type": "module",
+  "scripts": {
+    "dev": "launcher dev",
+    "build": "launcher build",
+    "preview": "launcher preview",
+    "lint": "eslint . --fix",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@ldesign/launcher": "workspace:*",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "@babel/core": "^7.28.5",
+    "@babel/parser": "^7.28.5",
+    "@babel/preset-react": "^7.28.5",
+    "typescript": "^5.7.3",
+    "vite": "^5.4.2",
+    "eslint": "^9.18.0"
+  }
+}
+
+
+
+
+
+
+
